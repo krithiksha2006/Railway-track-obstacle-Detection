@@ -1,0 +1,8 @@
+ultralytics
+scikit-learn
+xgboost
+gtts
+opencv-python
+pandas
+numpy
+streamlit
